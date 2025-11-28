@@ -1,0 +1,6 @@
+@N2N.AuthService_HostAddress = http://localhost:5004
+
+GET {{N2N.AuthService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "NGNlXIyfUhQxAmujxyoPtgS5CPuaaTjuWmXcohLk1zo=",
+  "Source": "N2N.AuthService",
+  "BasePath": "_content/N2N.AuthService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

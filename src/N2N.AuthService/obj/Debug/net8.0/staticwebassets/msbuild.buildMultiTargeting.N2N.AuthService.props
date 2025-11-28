@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/N2N.AuthService.props" />
+</Project>
